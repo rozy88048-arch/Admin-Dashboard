@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Admin Dashboard</h1>
+
+        <!-- Navigation -->
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside>
+            <h2>Menu</h2>
+            <nav aria-label="Sidebar navigation">
+                <ul>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="#users">Users</a></li>
+                    <li><a href="#reports">Reports</a></li>
+                    <li><a href="#settings">Settings</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+            <section>
+                <h2>Welcome to Admin Dashboard</h2>
+                <p>Manage your website information here.</p>
+            </section>
+
+            <!-- User Section -->
+            <section id="users">
+                <h2>User Information</h2>
+            <table>
+               <caption>User Information Table</caption>
+
+                <thead>
+                <tr>
+                 <th scope="col">ID</th>
+                 <th scope="col">Name</th>
+                 <th scope="col">Email</th>
+                 <th scope="col">Status</th>
+                </tr>
+                </thead>
+                <tbody id="userTableBody">
+                        <tr>
+                            <td>1</td>
+                            <td>Rahul</td>
+                            <td>rahul@gmail.com</td>
+                            <td>Active</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Sara</td>
+                            <td>sara@gmail.com</td>
+                            <td>Pending</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Ali</td>
+                            <td>ali@gmail.com</td>
+                            <td>Active</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Form Section -->
+           <section id="settings">
+
+    <h2>Add New User</h2>
+
+    <button type="button" id="openFormBtn">
+        Open Add User Form
+    </button>
+
+    <dialog id="userDialog" aria-labelledby="dialogTitle">
+
+        <h3 id="dialogTitle">Add New User</h3>
+
+        <form id="userForm" method="post">
+
+<fieldset>
+    <legend>User Details</legend>
+
+    <label>Full Name:</label>
+    <input type="text" id="name" name="name"
+           aria-label="Full Name" required>
+
+    <label>Email Address:</label>
+    <input type="email" id="email" name="email"
+           aria-label="Email Address" required>
+
+    <label>Password:</label>
+    <input type="password" id="password" name="password"
+           aria-label="Password" minlength="8" required>
+
+</fieldset>
+
+<button type="submit">Add User</button>
+
+<button type="button" id="closeUserDialog">
+    Cancel
+</button>
+
+        </form>
+
+    </dialog>
+
+</section>
+
+            <!-- Reports Section -->
+            <section id="reports">
+                <article>
+                <h2>Reports</h2>
+                <p>View your website reports here.</p>
+                </article>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Admin Dashboard. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

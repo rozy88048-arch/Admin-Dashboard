@@ -1,0 +1,222 @@
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+header h1 {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Main Layout */
+.container {
+    display: flex;
+    min-height: 80vh;
+}
+
+/* Sidebar */
+aside {
+    width: 220px;
+    background-color: #334155;
+    padding: 20px;
+    color: white;
+}
+
+aside h2 {
+    margin-bottom: 20px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside li {
+    margin-bottom: 18px;
+}
+
+aside a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+    padding: 30px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #1e293b;
+    color: white;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+/* Accessible Form Design */
+
+fieldset {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 5px;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+}
+
+form input {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+form button {
+    margin-top: 10px;
+}
+/* Add User Popup Styling */
+
+dialog#userDialog {
+    width: 350px;
+    max-width: 85%;
+    padding: 25px;
+    border: none;
+    border-radius: 10px;
+    margin: auto;
+    position: fixed;
+    inset: 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+dialog#userDialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+#userForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#userForm input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#userForm button {
+    padding: 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+}
